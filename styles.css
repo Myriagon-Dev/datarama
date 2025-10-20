@@ -155,7 +155,7 @@ select:focus {
 
 .editor-layout {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 2rem;
     margin-bottom: 2rem;
 }
@@ -177,7 +177,7 @@ select:focus {
 
 #input-area {
     flex: 1;
-    min-height: 500px;
+    min-height: 300px;
     padding: 1rem;
     border: 2px solid var(--border-color);
     border-radius: 0.5rem;
@@ -210,7 +210,7 @@ select:focus {
     border: 2px solid var(--border-color);
     border-radius: 0.5rem;
     padding: 1rem;
-    min-height: 500px;
+    min-height: 400px;
     background: #fafbfc;
 }
 
@@ -316,7 +316,7 @@ select:focus {
 
 #output-area {
     flex: 1;
-    min-height: 500px;
+    min-height: 300px;
     padding: 1rem;
     border: 2px solid var(--border-color);
     border-radius: 0.5rem;
@@ -422,12 +422,6 @@ select:focus {
 }
 
 /* Responsive Design */
-@media (max-width: 1200px) {
-    .editor-layout {
-        grid-template-columns: 1fr;
-    }
-}
-
 @media (max-width: 768px) {
     .toolbar {
         flex-direction: column;
